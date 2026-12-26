@@ -1,0 +1,122 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Estação Do Café, Cuiabá</title><meta name="description" content="Estação Do Café, Av. Brasil, 430, Cuiabá. Misto quente, cappuccino, milkshake e doces. Peça pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css">
+<style>
+:root{--az:#17315c;--az2:#244a86;--am:#f0b04a;--vd:#2d6a4a;--cr:#f6f0e3;--tx:#1a1f2b;--m:20px}
+*{box-sizing:border-box;margin:0}
+html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 'Hanken Grotesk',sans-serif;background:var(--cr);color:var(--tx)}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:'Bowlby One',sans-serif;font-weight:400;line-height:1.02;letter-spacing:.005em}
+.w{max-width:1120px;margin:0 auto;padding:0 var(--m)}
+section{padding:64px 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--am);color:var(--az);font-weight:700;text-decoration:none;border-radius:4px;border:2px solid var(--az);box-shadow:4px 4px 0 var(--az)}
+.btn.az{background:var(--az);color:#fff;border-color:var(--az);box-shadow:4px 4px 0 var(--am)}
+.rot{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+/* topo */
+.topo{background:var(--az);color:#fff;padding:0;display:grid;grid-template-columns:minmax(0,1fr)}
+.topo .foto{aspect-ratio:1/1;overflow:hidden}.topo .foto img{width:100%;height:100%;object-fit:cover}
+.topo .tx{padding:36px var(--m) 52px;border-top:10px solid var(--vd)}
+.topo .rot{color:var(--am)}
+.topo h1{font-size:clamp(40px,12vw,64px);margin:12px 0 16px}
+.topo p{max-width:30em;margin-bottom:26px;color:#e6ecf7}
+.topo .bt{display:flex;flex-wrap:wrap;gap:14px}
+.placa{display:inline-block;margin-top:26px;border:2px solid #fff;padding:6px 12px;font-size:14px;font-weight:700}
+@media(min-width:900px){.topo{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:640px}.topo .foto{order:2;aspect-ratio:auto}.topo .tx{order:1;border-top:0;border-right:10px solid var(--vd);padding:80px 56px;display:flex;flex-direction:column;justify-content:center}}
+/* faixa */
+.faixa{background:var(--am);color:var(--az);padding:22px 0}
+.faixa .w{display:flex;flex-wrap:wrap;gap:6px 28px;justify-content:space-between;align-items:center;font-weight:700}
+.faixa b{font-family:'Bowlby One';font-weight:400;font-size:28px}
+/* vitrine */
+.vit h2,.casa h2,.gal h2,.dep h2,.ped h2,.duv h2,.hor h2{font-size:clamp(32px,9vw,52px);margin:10px 0 28px}
+.vit .rot,.gal .rot,.ped .rot,.duv .rot,.hor .rot{color:var(--az2)}
+.cards{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--az);box-shadow:6px 6px 0 var(--az);display:flex;flex-direction:column;min-width:0}
+.card .pic{aspect-ratio:6/5;overflow:hidden;border-bottom:2px solid var(--az)}.card .pic img{width:100%;height:100%;object-fit:cover}
+.cb{padding:22px 22px 26px;display:flex;flex-direction:column;gap:10px;flex:1;align-items:flex-start}
+.no{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vd)}
+.cb h3{font-size:26px;color:var(--az)}.cb p{flex:1}
+@media(min-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.card:last-child{grid-column:1/-1;flex-direction:row}.card:last-child .pic{flex:1.2;aspect-ratio:auto;border:0;border-right:2px solid var(--az)}.card:last-child .cb{flex:1;justify-content:center}}
+/* casa */
+.casa{background:var(--vd);color:#fff}
+.casa .g2c{display:grid;grid-template-columns:minmax(0,1fr);gap:28px;align-items:center}
+.casa .pic{border:6px solid #fff;aspect-ratio:16/10;overflow:hidden}.casa .pic img{width:100%;height:100%;object-fit:cover}
+.casa .rot{color:#fff;opacity:.9}
+.casa p{margin-bottom:14px;max-width:34em}
+@media(min-width:860px){.casa .g2c{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}}
+.frase{background:var(--az);color:#fff;padding:72px 0}
+.frase p{font-family:'Bowlby One';font-size:clamp(28px,8vw,52px);line-height:1.08;max-width:18em}
+/* galeria */
+.gl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.g{aspect-ratio:1/1;overflow:hidden;border:2px solid var(--az)}.g img{width:100%;height:100%;object-fit:cover}
+.g1,.g6{grid-column:1/-1;aspect-ratio:16/10}
+@media(min-width:760px){.gl{grid-template-columns:repeat(3,minmax(0,1fr))}.g1,.g6{grid-column:span 2;aspect-ratio:auto}}
+/* depoimentos */
+.dep{background:var(--az);color:#fff}.dep .rot{color:var(--am)}
+.dl{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.dl figure{background:#fff;color:var(--tx);padding:26px;border-left:10px solid var(--am)}
+.dl blockquote{font-size:19px;line-height:1.45}.dl figcaption{margin-top:14px;font-weight:700;color:var(--az)}
+.est{color:#b56f00;letter-spacing:.1em;font-size:20px}
+@media(min-width:760px){.dl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* pedido */
+[data-pedido]{background:#fff;border:2px solid var(--az);box-shadow:6px 6px 0 var(--az);padding:26px;max-width:640px}
+fieldset{border:0;padding:0;min-width:0}legend{font-weight:700;font-size:20px;color:var(--az);margin-bottom:12px}
+fieldset label{display:flex;align-items:center;gap:10px;padding:12px 16px;border:2px solid var(--az);margin-bottom:10px;font-weight:500;background:var(--cr);color:var(--tx)}
+label:has(input[type=checkbox]:checked){background:var(--az);color:#fff}
+label:has(:focus-visible){outline:3px solid var(--am);outline-offset:2px}
+[data-pedido] input[type=text]{border:2px solid var(--az);padding:0 14px;margin:6px 0 16px;background:#fff;color:var(--tx);font-family:inherit}
+[data-msg]{background:var(--cr);padding:14px;margin-bottom:18px;border-left:6px solid var(--vd);font-size:16px}
+[data-pedido]>label{font-weight:700;color:var(--az)}
+/* duvidas */
+.duv details{border-bottom:2px solid var(--az)}.duv summary{font-weight:700;font-size:19px;color:var(--az);padding:14px 0}.duv details p{padding:0 0 18px;max-width:40em}
+.duv .w>div{max-width:760px}
+/* horario */
+.hor{background:var(--am);color:var(--az)}.hor .rot{color:var(--az)}
+.hr{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hr ul{list-style:none;padding:0;font-weight:500}.hr li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:2px solid var(--az)}
+.hr address{font-style:normal;font-size:19px;margin-bottom:18px}
+@media(min-width:760px){.hr{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+footer{background:var(--az);color:#dfe7f5;padding:34px 0 120px;font-size:15px}
+.fixo{position:fixed;left:16px;right:16px;bottom:16px;z-index:9;transform:translateY(170%);transition:transform .3s;}.fixo.on{transform:none}.fixo .btn{width:100%}
+@media(min-width:900px){.fixo{display:none}footer{padding-bottom:34px}}
+</style></head><body>
+<header class="topo"><div class="foto"><img src="img/topo.jpg" alt="Cappuccino, café, donut e pão de queijo na mesa de madeira" width="1200" height="1200"></div>
+<div class="tx"><span class="rot" data-abre="0">Av. Brasil, 430 · Cuiabá</span><h1 data-abre="1">Estação Do Café</h1><p data-abre="2">Café, pão na chapa, milkshake e a vitrine de doces. Escolha o que vai hoje e peça pelo WhatsApp.</p>
+<div class="bt" data-abre="3"><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn az" href="#vitrine" style="border-color:#fff">Ver o que tem</a></div>
+<span class="placa" data-abre="4">Aberto desde 5h30 · nota 4,4 no Google</span></div></header>
+<div class="faixa"><div class="w"><span><b>4,4</b> nota no Google</span><span><b>1.194</b> avaliações</span><span>Seg a sáb 5h30 às 20h30</span></div></div>
+<section class="vit" id="vitrine"><div class="w"><span class="rot">Na mesa da Estação</span><h2>Para quem desce na Plataforma do café</h2><div class="cards"><article class="card" data-entra="sobe"><div class="pic"><img src="img/misto.jpg" alt="Misto quente" loading="lazy" width="1200" height="1000"></div><div class="cb"><span class="no">Plataforma 01</span><h3>Misto quente</h3><p>Pão tostado na chapa, com queijo derretido no meio.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20pedir%20um%20misto%20quente.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/donut.jpg" alt="Café com donut e pão de queijo" loading="lazy" width="1200" height="1000"></div><div class="cb"><span class="no">Plataforma 02</span><h3>Café com donut e pão de queijo</h3><p>Cappuccino ou café preto, com donut e pão de queijo na mesma mesa.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9%20com%20donut%20e%20p%C3%A3o%20de%20queijo.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/shake.jpg" alt="Milkshake com chantilly" loading="lazy" width="1200" height="1000"></div><div class="cb"><span class="no">Plataforma 03</span><h3>Milkshake com chantilly</h3><p>Copo alto com calda de chocolate escorrendo e chantilly por cima.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake%20com%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/capp.jpg" alt="Cappuccino" loading="lazy" width="1200" height="1000"></div><div class="cb"><span class="no">Plataforma 04</span><h3>Cappuccino</h3><p>Na xícara branca, com a espuma cremosa por cima.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="sobe"><div class="pic"><img src="img/vitrine.jpg" alt="Doces da vitrine" loading="lazy" width="1200" height="1000"></div><div class="cb"><span class="no">Plataforma 05</span><h3>Doces da vitrine</h3><p>Tortas, doces e bolos expostos na vitrine, de olho em você.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20ver%20os%20doces%20da%20vitrine.%20O%20que%20tem%20hoje%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="casa"><div class="w g2c"><div><span class="rot">A casa</span><h2>Esquina da Av. Brasil, com palmeiras na porta</h2><p>A Estação Do Café fica no Cpa II, em Cuiabá. É só procurar a fachada azul e verde com as palmeiras na calçada.</p><p>Por dentro tem café, salgados, doces, bolos e bebidas, e também algumas coisas de mercearia, como leite e sucos.</p><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site.%20Posso%20passar%20a%C3%AD%20agora%3F" target="_blank" rel="noopener">Falar com a casa</a></div>
+<div data-entra="foto"><div class="pic"><img src="img/loja.jpg" alt="Fachada da Estação Do Café na Av. Brasil" loading="lazy" width="1200" height="555"></div></div></div></section>
+<div class="frase"><div class="w"><p data-palavras>Café quentinho, pão na chapa e vitrine cheia desde as cinco e meia da manhã.</p></div></div>
+<section class="gal"><div class="w"><span class="rot">Olha só</span><h2>Da mesa para a vitrine</h2><div class="gl"><div class="g g1"><img src="img/g1.jpg" alt="" loading="lazy" width="900" height="900"></div><div class="g g2"><img src="img/g2.jpg" alt="" loading="lazy" width="900" height="900"></div><div class="g g3"><img src="img/g3.jpg" alt="" loading="lazy" width="900" height="900"></div><div class="g g4"><img src="img/g4.jpg" alt="" loading="lazy" width="900" height="900"></div><div class="g g5"><img src="img/g5.jpg" alt="" loading="lazy" width="900" height="900"></div><div class="g g6"><img src="img/g6.jpg" alt="" loading="lazy" width="900" height="900"></div></div></div></section>
+<section class="dep"><div class="w"><span class="rot">Nota 4,4 · 1.194 avaliações no Google</span><h2>Quem deu 5 estrelas</h2><div class="dl">
+<figure><div class="est" aria-label="5 estrelas">★★★★★</div><blockquote>Ambiente confortável, limpo e organizado. Tem muitas opções de salgados, doces, bolos, bebidas, vende também algumas coisas de mercearia,leite,sucos, refrigerante entre tantas outras coisas. E tem um capuccino maravilhoso</blockquote><figcaption>Pamila S., no Google</figcaption></figure>
+<figure><div class="est" aria-label="5 estrelas">★★★★★</div><blockquote>Ambiente muito gostoso e a comida muito gostosa ❤️🎉</blockquote><figcaption>Daniela S., no Google</figcaption></figure></div></div></section>
+<section class="ped"><div class="w"><span class="rot">Monte o pedido</span><h2>O que vai hoje?</h2>
+<form data-pedido="5565992488498" data-oi="Oi, Estação Do Café! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?">
+<fieldset><legend>Marque o que você quer</legend><label><input type="checkbox" value="um misto quente" checked>Misto quente</label><label><input type="checkbox" value="um cappuccino">Cappuccino</label><label><input type="checkbox" value="um café com donut e pão de queijo">Café com donut e pão de queijo</label><label><input type="checkbox" value="um milkshake com chantilly">Milkshake com chantilly</label><label><input type="checkbox" value="doces da vitrine">Doces da vitrine</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas">
+<p data-msg aria-live="polite">Oi, Estação Do Café! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="btn" href="https://wa.me/5565992488498" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section class="duv"><div class="w"><span class="rot">Dúvidas</span><h2>Antes de vir</h2><div>
+<details><summary>Como faço o pedido?</summary><p>Marque o que quer no "monte o pedido" acima e toque em enviar. A mensagem já vai pronta para o WhatsApp da casa.</p></details>
+<details><summary>Quanto custa?</summary><p>Os valores a gente passa na conversa do WhatsApp. Pergunte pelo item que quiser.</p></details>
+<details><summary>Vocês entregam?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sábado, das 5h30 às 20h30. Domingo, das 5h30 ao meio-dia.</p></details>
+<details><summary>Onde fica?</summary><p>Av. Brasil, 430, Cpa II, Cuiabá, MT.</p></details></div></div></section>
+<section class="hor"><div class="w"><span class="rot">Horário e endereço</span><h2>Venha tomar um café</h2><div class="hr"><div><address>Av. Brasil, 430<br>Cpa II, Cuiabá - MT<br>CEP 78055-508</address><a data-btn class="btn az" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+<ul><li><span>Segunda a sexta</span><span>5h30 às 20h30</span></li><li><span>Sábado</span><span>5h30 às 20h30</span></li><li><span>Domingo</span><span>5h30 às 12h</span></li></ul></div></div></section>
+<footer><div class="w">Estação Do Café · Av. Brasil, 430, Cpa II, Cuiabá - MT · (65) 99248-8498</div></footer>
+<div class="fixo" id="fx"><a data-btn class="btn" href="https://wa.me/5565992488498?text=Oi%2C%20Esta%C3%A7%C3%A3o%20Do%20Caf%C3%A9%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a></div>
+<script>(function(){var f=document.getElementById('fx');function s(){f.classList.toggle('on',scrollY>700)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script src="kit.js" defer></script><!-- contador-nx --><script>(function(){if(window.__nx)return;window.__nx=1;try{if(/[?&]eu=1/.test(location.search))localStorage.nxEu=1;if(localStorage.nxEu||navigator.webdriver)return}catch(_){}
+var U='https://script.google.com/macros/s/AKfycbyFytInwyWP-kM-YPjTfCUeLyS7k-RDUWj7mnm_q9KVO40GN4NDI3y2jcAiJPwiyg-n/exec',s=location.pathname.split('/')[1]||location.hostname,t0=Date.now(),mx=0,id=Math.random().toString(36).slice(2,10),a=/Mobi|Android|iPhone/i.test(navigator.userAgent)?'celular':'pc',fim=0;
+function rol(){var h=document.documentElement;mx=Math.max(mx,Math.min(100,Math.round((scrollY+innerHeight)/Math.max(1,h.scrollHeight)*100)))}
+function env(e){var q='?s='+encodeURIComponent(s)+'&e='+e+'&t='+Math.round((Date.now()-t0)/1000)+'&r='+mx+'&id='+id+'&a='+a;try{if(!navigator.sendBeacon(U+q))throw 0}catch(_){try{fetch(U+q,{method:'POST',mode:'no-cors',keepalive:true})}catch(_){}}}
+addEventListener('scroll',rol,{passive:true});rol();env('abriu');
+function sai(){if(fim)return;fim=1;rol();env('saiu')}
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')sai();else fim=0});addEventListener('pagehide',sai)})();</script>
+</body></html>
